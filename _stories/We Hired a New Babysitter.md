@@ -5,6 +5,7 @@ date: 2026-10-07        # year-month-day; controls the order on the home page
 genre: Creature Feature
 length: Medium
 summary: "An unfamiliar babysitter sends disturbing messages to a family who are leaving their daughter for the first time."
+reddit: "https://www.reddit.com/r/nosleep/s/nDeiJgAmEH"
 # notes: "An optional author's note"   # remove the # to use it
 # published: false      # remove the # at the start to hide a story (a draft)
 ---

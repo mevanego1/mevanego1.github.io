@@ -5,6 +5,7 @@ date: 2026-08-05        # year-month-day; controls the order on the home page
 genre: Creature Feature
 length: Long
 summary: "A woman plants a flower that is unlike anything she has ever seen before."
+reddit: "https://www.reddit.com/r/TalesFromTheCreeps/s/2UfnpAtNKw"
 # notes: "An optional author's note"   # remove the # to use it
 # published: false      # remove the # at the start to hide a story (a draft)
 ---

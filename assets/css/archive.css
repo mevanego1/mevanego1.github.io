@@ -266,6 +266,8 @@ a { color: inherit; }
 }
 .genre-sep { color: var(--muted); margin: 0 8px; font-size: 0.75rem; }
 .meta { font: 0.8rem var(--sans); color: var(--muted); margin: 0; }
+.reddit-link { color: var(--accent); text-decoration: none; white-space: nowrap; }
+.reddit-link:hover { text-decoration: underline; }
 .story-body {
   font-family: var(--story-font, var(--serif));
   font-size: var(--story-size, 1em);

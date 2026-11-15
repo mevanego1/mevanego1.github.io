@@ -5,6 +5,7 @@ genre: Supernatural Horror
 length: Short
 summary: "After moving in with his girlfriend, Ryan discovers that she cannot fall asleep without her 'white noise.'"
 notes: "This story was written while I was on the train."
+reddit: "https://www.reddit.com/r/nosleep/s/K9AooCTuz3"
 ---
 
 I waved goodbye to Trevor, sending him off with half a box of pepperoni pizza and a handful of leftover beers. It should prove to be more than fair payment for the few hours of manual labor that it took to help move Faye and me into our new home. He was the last of our motley crew to leave, staying well into the evening.

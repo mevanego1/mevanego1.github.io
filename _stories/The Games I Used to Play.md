@@ -5,6 +5,7 @@ date: 2026-04-25        # year-month-day; controls the order on the home page
 genre: Psychological Horror
 length: Long
 summary: "Reenacting childhood games bring back forgotten memories for a troubled narrator."
+reddit: "https://www.reddit.com/r/nosleep/s/Bh2xW8t4ao"
 # notes: "An optional author's note"   # remove the # to use it
 # published: false      # remove the # at the start to hide a story (a draft)
 ---

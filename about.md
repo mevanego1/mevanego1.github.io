@@ -12,7 +12,7 @@ You can contact me directly via Reddit DM, please ask for permission before narr
 
 For business inquires you can reach me at **evanegobooks@gmail.com**
 
-If you are interested in my writing and would like to check out my fantasy novel, **Shadoweaver** that I published, head [here](https://www.amazon.com/dp/B0DJNCML1L?plpRedirect=mhFallback&ref=clp_hp_h_pc).
+If you are interested in my writing and would like to check out my fantasy novel, **Shadoweaver**, head [here](https://www.amazon.com/dp/B0DJNCML1L?plpRedirect=mhFallback&ref=clp_hp_h_pc).
 
 
 </div>

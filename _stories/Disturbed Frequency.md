@@ -5,6 +5,7 @@ date: 2026-10-01        # year-month-day; controls the order on the home page
 genre: Cosmic Horror
 length: Medium
 summary: "If you are ever driving alone on I-40 in the middle of the night, do not turn on the radio."
+reddit: "https://www.reddit.com/r/nosleep/s/jAZo7Zkoja"   # link to the original post; remove the # to use it
 # notes: "An optional author's note"   # remove the # to use it
 # published: false      # remove the # at the start to hide a story (a draft)
 ---

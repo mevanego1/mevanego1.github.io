@@ -4,6 +4,7 @@ title: "Your Story Title"
 date: 2026-11-13        # year-month-day; controls the order on the home page
 genre: Horror           # e.g. Psychological Horror, Body Horror, Fantasy
 length: Medium          # Flash, Short, Medium, Long or Novella
+# reddit: "https://www.reddit.com/r/nosleep/comments/..."   # link to the original post; remove the # to use it
 summary: "One or two sentences shown on the home page."
 # notes: "An optional author's note"   # remove the # to use it
 # published: false      # remove the # at the start to hide a story (a draft)

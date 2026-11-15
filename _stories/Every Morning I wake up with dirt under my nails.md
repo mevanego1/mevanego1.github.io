@@ -5,6 +5,7 @@ date: 2026-10-25        # year-month-day; controls the order on the home page
 genre: Creature Feature
 length: Medium
 summary: "Every morning a man wakes up with dirt under his fingernails and no memory to how it got there."
+reddit: "https://www.reddit.com/r/nosleep/s/fhXu94xbeA"
 # notes: "An optional author's note"   # remove the # to use it
 # published: false      # remove the # at the start to hide a story (a draft)
 ---
