@@ -12,8 +12,8 @@ layout: default
     {% if page.subtitle and page.subtitle != "" %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
     <p class="meta">
       {{ page.date | date: "%B %-d, %Y" }} · {{ words }} words · {{ minutes }} min read
-      {% if page.reddit and page.reddit != "" %}{% assign sub = page.reddit | split: "/r/" | last | split: "/" | first %}{% unless page.reddit contains "/r/" %}{% assign sub = "" %}{% endunless %}
-      · <a class="reddit-link" href="{{ page.reddit }}" target="_blank" rel="noopener">Originally posted on {% if sub != "" %}r/{{ sub }}{% else %}Reddit{% endif %} <span aria-hidden="true">↗</span></a>
+      {% if page.reddit and page.reddit != "" %}
+      · <a class="reddit-link" href="{{ page.reddit }}" target="_blank" rel="noopener">See original reddit post <span aria-hidden="true">↗</span></a>
       {% endif %}
     </p>
   </header>
