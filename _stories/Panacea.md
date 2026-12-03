@@ -92,7 +92,7 @@ I considered it for a moment. Surgery did sound… concerning. But this opportun
 
 “I’m in. Tell me what else I need to know.”
 
-—--
+***
 
 The lady on the phone didn’t lie. I was done with the operation in less than fifteen minutes. I was facedown the entire time and thanks to whatever anesthesia they shot up my system with, I was numb or unconscious throughout the entire process. I was on my way out of the quaint little surgery center when the receptionist called out to me.
 
@@ -146,7 +146,7 @@ I forced a small nod.
 
 Sajan closed my door as I rested my eyes. Even with the golden afternoon sun shining into my room, I was able to drift away into a peaceful, dreamless, sleep.
 
-–--
+***
 
 I woke from my nap to the feeling of bile rising in my throat. I moved like a drunken bull, pounding out of my room and into the bathroom just in time to see the contents of my stomach empty into the toilet.
 
@@ -162,7 +162,7 @@ Seconds after the cough drop was swallowed, I began to feel the tickle in my thr
 
 No cough came while the lemon flavored drop was in my mouth, but I was more concerned about what would certainly be an upcoming long and sleepless night.
 
-—--
+***
 
 When I woke up in the morning, I was surprised by two things.
 
@@ -226,7 +226,7 @@ Delivering food on my bike was undoubtedly the most stable income that I had acc
 
 I flipped Sajan off playfully as I left our apartment.
 
-—--
+***
 
 I was halfway through my first delivery when I veered into an alleyway. I let my bike crash heavily onto the pavement as I keeled over. My first instinct was to pull off my winter jacket, exposing my sweat soaked undershirt to the cool weather. The heat on my forehead had returned, surging to a new peak temperature. The typically frigid wind that came with biking did little to absolve my uncomfortable warmth.
 
@@ -262,7 +262,7 @@ I knew that I didn’t have much time. My appetite was sated for now, but I coul
 
 I retrieved my bike and began pedalling home vigorously. I left the warm burrito bag untouched on the ground of the alleyway.
 
-—--
+***
 
 By the time that I had made it home, my plague had returned and was beginning to ramp up. Every second mattered as I burst inside and sprinted to the bathroom. I locked the door behind me before Sajan could even register what had happened.
 
