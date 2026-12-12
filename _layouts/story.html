@@ -106,6 +106,17 @@ layout: default
 
   <div class="end-mark" aria-hidden="true">✦</div>
 
+  {% if page.embed and page.embed != "" %}
+  {% if page.embed contains "embed" %}{% assign embed_src = page.embed %}{% else %}{% assign embed_src = page.embed | split: "?" | first | append: "?embed" %}{% endif %}
+  <section class="story-embed">
+    <p class="side-label">{{ page.embed_title | default: "Watch" }}</p>
+    <div class="embed-frame">
+      <iframe loading="lazy" src="{{ embed_src }}" title="{{ page.embed_title | default: page.title | escape }}" allow="fullscreen" allowfullscreen></iframe>
+    </div>
+    {% if page.embed_credit and page.embed_credit != "" %}<p class="embed-credit">{{ page.embed_credit | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
+  </section>
+  {% endif %}
+
   <script>
   /* Reading progress: top bar, saved position, "resume" button */
   (function () {

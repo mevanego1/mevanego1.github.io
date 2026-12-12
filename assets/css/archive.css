@@ -309,6 +309,17 @@ a { color: inherit; }
 .story-body hr::after { content: "⁂"; color: var(--muted); }
 .story-body blockquote { margin: 1.5em 0; padding-left: 1.2em; border-left: 2px solid var(--line); color: var(--muted); font-style: italic; }
 .end-mark { text-align: center; color: var(--accent); margin: 40px 0; }
+/* Embedded video / animation at the end of a story */
+.story-embed { margin: 8px 0 48px; text-align: center; }
+.embed-frame {
+  position: relative; aspect-ratio: 16 / 9; width: 100%;
+  border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+  background: #000; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+.embed-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.embed-credit { font: 0.8rem var(--sans); color: var(--muted); margin: 12px 0 0; }
+.embed-credit a { color: var(--accent); }
+
 .author-note { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 24px; font-size: 0.95rem; }
 .author-note h2 { font: 500 0.75rem var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 8px; }
 .author-note p:last-child { margin-bottom: 0; }

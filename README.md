@@ -71,6 +71,7 @@ Your stories stay in your GitHub repository no matter which domain you use. If y
 - **Book cover:** save an image as `assets/img/shadoweaver.jpg`, then set `cover: "/assets/img/shadoweaver.jpg"`. Until you do, a simple drawn cover is shown.
 - **Theme:** the site is dark by default. Readers can switch to light with the ☀ button, and their choice is remembered. Colors are at the top of `assets/css/archive.css`.
 - **Link to the original Reddit post:** add a line like `reddit: "https://www.reddit.com/r/nosleep/comments/..."` to the top section of a story. A link shows under the title. Leave it out and nothing shows.
+- **Video or animation at the end of a story:** add `embed: "..."` with a Canva share link (other embeddable players such as YouTube embed links work too). Optional: `embed_title:` for the heading above it and `embed_credit:` to credit the creator.
 - **Reading progress:** each reader's progress is saved in their own browser. Nothing is sent anywhere.
 
 ## Keeping a backup

@@ -7,6 +7,9 @@ length: Medium          # Flash, Short, Medium, Long or Novella
 # reddit: "https://www.reddit.com/r/nosleep/comments/..."   # link to the original post; remove the # to use it
 summary: "One or two sentences shown on the home page."
 # notes: "An optional author's note"   # remove the # to use it
+# embed: "https://www.canva.com/design/.../watch"   # a video/animation shown at the end; remove the # to use it
+# embed_title: "Watch"
+# embed_credit: "Animation by [Name](https://link)"
 # published: false      # remove the # at the start to hide a story (a draft)
 ---
 

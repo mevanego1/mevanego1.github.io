@@ -5,6 +5,9 @@ genre: Psychological Horror
 length: Short
 summary: "A short PSA about children that disappear generationally."
 reddit: "https://www.reddit.com/r/shortscarystories/comments/1y9a8g3/psa_missing_children/"
+embed: "https://www.canva.com/design/DAHdWTmNAOQ/k0kQFenbF_nKUrX5gerPgQ/watch?embed"
+embed_title: "Watch: Hiraeth"
+embed_credit: "Animation by Carey Wang"   # remove the # and fill in to credit the animator
 ---
 
 On December 1st, 1996, seventeen thousand, four hundred and ninety-nine children under the age of ten went missing around the world. I’m not talking about the documented cases of abductions that make the news, or the unlucky kids that get their faces plastered on milk cartons. One morning these children existed, the next, they did not. All traces of them had been entirely removed from the collective consciousness. You may have once had a brother, a best friend, or even a child of your own that completely slipped out of your life. Today, you would retain no memory of them, but if you have ever felt a distant yanking on that invisible thread of twine tied around your heart, you likely knew one of the missing children.
