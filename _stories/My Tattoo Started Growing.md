@@ -6,6 +6,9 @@ genre: Body Horror
 length: Medium
 summary: "After a long night out a man wakes up with a bizarre new tattoo."
 reddit: "https://www.reddit.com/r/nosleep/s/UfmFpRhE2D"
+embed: "https://www.youtube.com/watch?v=c2LsMqe9ppU"
+embed_title: "Listen to the narration"
+embed_credit: "Narrated by [The Dark Archives](https://www.youtube.com/watch?v=c2LsMqe9ppU)"
 # notes: "An optional author's note"   # remove the # to use it
 # published: false      # remove the # at the start to hide a story (a draft)
 ---

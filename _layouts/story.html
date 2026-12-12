@@ -107,11 +107,40 @@ layout: default
   <div class="end-mark" aria-hidden="true">✦</div>
 
   {% if page.embed and page.embed != "" %}
-  {% if page.embed contains "embed" %}{% assign embed_src = page.embed %}{% else %}{% assign embed_src = page.embed | split: "?" | first | append: "?embed" %}{% endif %}
+  {% comment %} Turn a normal share link into an embeddable player link {% endcomment %}
+  {% assign e = page.embed | strip %}
+  {% assign embed_kind = "" %}
+  {% if e contains "youtube.com/watch" %}
+    {% assign vid = e | split: "v=" | last | split: "&" | first %}
+    {% assign embed_src = "https://www.youtube-nocookie.com/embed/" | append: vid %}
+  {% elsif e contains "youtu.be/" %}
+    {% assign vid = e | split: "youtu.be/" | last | split: "?" | first | split: "&" | first %}
+    {% assign embed_src = "https://www.youtube-nocookie.com/embed/" | append: vid %}
+  {% elsif e contains "youtube.com/shorts/" %}
+    {% assign vid = e | split: "shorts/" | last | split: "?" | first %}
+    {% assign embed_src = "https://www.youtube-nocookie.com/embed/" | append: vid %}
+    {% assign embed_kind = "vertical" %}
+  {% elsif e contains "embed" %}
+    {% assign embed_src = e %}
+  {% elsif e contains "canva.com" %}
+    {% assign embed_src = e | split: "?" | first | append: "?embed" %}
+  {% else %}
+    {% assign embed_src = e %}
+  {% endif %}
+  {% assign embed_start = page.embed_start | default: "" %}
+  {% if embed_start == "" and embed_src contains "youtube" %}
+    {% if e contains "&t=" %}{% assign embed_start = e | split: "&t=" | last | split: "&" | first | remove: "s" %}
+    {% elsif e contains "?t=" %}{% assign embed_start = e | split: "?t=" | last | split: "&" | first | remove: "s" %}{% endif %}
+  {% endif %}
+  {% assign embed_start = embed_start | append: "" | strip %}
+  {% if embed_start != "" and embed_src contains "youtube" %}
+    {% if embed_src contains "?" %}{% assign embed_src = embed_src | append: "&start=" | append: embed_start %}{% else %}{% assign embed_src = embed_src | append: "?start=" | append: embed_start %}{% endif %}
+  {% endif %}
+  {% if page.embed_shape == "vertical" %}{% assign embed_kind = "vertical" %}{% endif %}
   <section class="story-embed">
     <p class="side-label">{{ page.embed_title | default: "Watch" }}</p>
-    <div class="embed-frame">
-      <iframe loading="lazy" src="{{ embed_src }}" title="{{ page.embed_title | default: page.title | escape }}" allow="fullscreen" allowfullscreen></iframe>
+    <div class="embed-frame{% if embed_kind == "vertical" %} vertical{% endif %}">
+      <iframe loading="lazy" src="{{ embed_src }}" title="{{ page.embed_title | default: page.title | escape }}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
     {% if page.embed_credit and page.embed_credit != "" %}<p class="embed-credit">{{ page.embed_credit | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
   </section>

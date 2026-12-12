@@ -6,6 +6,9 @@ genre: Cosmic Horror
 length: Medium
 summary: "If you are ever driving alone on I-40 in the middle of the night, do not turn on the radio."
 reddit: "https://www.reddit.com/r/nosleep/s/jAZo7Zkoja"   # link to the original post; remove the # to use it
+embed: "https://www.youtube.com/watch?v=NKuWMk5HWXU&t=5402s"
+embed_title: "Listen to the narration"
+embed_credit: "Narrated by [Slumber Reads](https://www.youtube.com/watch?v=NKuWMk5HWXU&t=5402s), starting at 1:30:02"
 # notes: "An optional author's note"   # remove the # to use it
 # published: false      # remove the # at the start to hide a story (a draft)
 ---

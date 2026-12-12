@@ -6,6 +6,9 @@ genre: Creature Feature
 length: Medium
 summary: "An unfamiliar babysitter sends disturbing messages to a family who are leaving their daughter for the first time."
 reddit: "https://www.reddit.com/r/nosleep/s/nDeiJgAmEH"
+embed: "https://www.youtube.com/watch?v=306_FqODxXQ"
+embed_title: "Listen to the German narration"
+embed_credit: "Narrated in German by [Taybor liest Horrorgeschichten](https://www.youtube.com/watch?v=306_FqODxXQ)"
 # notes: "An optional author's note"   # remove the # to use it
 # published: false      # remove the # at the start to hide a story (a draft)
 ---
